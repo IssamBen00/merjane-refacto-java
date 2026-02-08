@@ -1,4 +1,4 @@
-package com.nimbleways.springboilerplate.services.implementations;
+package com.nimbleways.springboilerplate.business.services.implementations;
 
 import java.time.LocalDate;
 
